@@ -19,8 +19,8 @@ const usuarios = [
 ];
 
 let [usuario] = usuarios;
-//console.log(usuario.nome);
-//console.log(usuario.cidade);
+console.log(usuario.nome);
+console.log(usuario.cidade);
 
 // Desafio 2: Crie um novo array `usuariosDoNorte`, cópia do original, 
 // mas adicionando um novo usuário. 
@@ -35,13 +35,13 @@ const usuariosDoNorte = [...usuarios,
 }
 ];
 
-//console.log(usuariosDoNorte);
+console.log(usuariosDoNorte);
 
 // Desafio 3: Crie um novo objeto `beatrizAtualizada` com todas as infos originais, mas com o email "bia.dev@exemplo.com". Use o spread operator.
 
 const beatrizAtualizada = {...usuarios };
 beatrizAtualizada[1].email = "bia.dev@exemplo.com";
-//console.log(beatrizAtualizada[1]);
+console.log(beatrizAtualizada[1]);
 
 // Desafio 4: Crie uma função `mostrarInteresses(usuario)` 
 // que use destructuring no parâmetro para extrair `nome` e `interesses` e imprima uma frase com eles.
